@@ -5,11 +5,11 @@
   "tokens": [
     {
       "chainId": 1,
-      "address": "0xTON_ADRESSE_CONTRAT",
+      "address": "0x404fC3E81B9D5b15316F22480DeB87dfD399AF1D",
       "name": "USDT Token",
       "symbol": "USDT",
       "decimals": 18,
-      "logoURI": "https://TON_GITHUB.github.io/fusdf/logo.png"
+      "logoURI": "https://parospares.github.io/USFDT/logo.png"
     }
   ]
 }
