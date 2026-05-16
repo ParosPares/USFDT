@@ -1,0 +1,15 @@
+{
+  "name": "USDT Official List",
+  "timestamp": "2025-01-01T00:00:00Z",
+  "version": { "major": 1, "minor": 0, "patch": 0 },
+  "tokens": [
+    {
+      "chainId": 1,
+      "address": "0xTON_ADRESSE_CONTRAT",
+      "name": "USDT Token",
+      "symbol": "USDT",
+      "decimals": 18,
+      "logoURI": "https://TON_GITHUB.github.io/fusdf/logo.png"
+    }
+  ]
+}
